@@ -24,16 +24,30 @@ __编译过程__
 
 * 交叉编译环境：我采用的编译器版本是`arm-eabi-4.4.3`，一开始用官网4.6报了不少错误。
 * 三星提供的GT-I9300内核源代码：在http://opensource.samsung.com/上搜索`GT-I9300`即可，我用的是最新的：GT-I9300_JB_Opensource_Update9.zip
-* 解压开文件，创建目录，解压内核源码
+* 解压开文件可以得到两个文件，分别是`Kernel.tar.gz`，`Platform.tar.gz`，创建目录，解压内核源码
 ```bash
 $ unzip GT-I9300_JB_Opensource_Update9.zip
-$ mkdir kernel && mv Kernel.zip kernel
-$ unzip 
+$ mkdir kernel && mv Kernel.tar.gz kernel && cd kernel
+$ tar -zxvf Kernel.tar.gz
 ```
 
 * 配置编译器路径和生成.config文件
-* 添加我们所需要的模块
-* 将生成的uvcvideo.ko发送到手机中，并使用`insmod`加载该驱动模块
+```bash
+#用vim编辑器打开，找到变量CROSS_COMPILE并设置好交叉编译工具的路径。
+#例如在我的配置中为：
+# CROSS_COMPILE	?= /home/zcb/Github/android_prebuilt_toolchains/arm-eabi-4.4.3/bin/arm-eabi-
+$ gvim Makefile
+$ make arch=arm m0_00_defconfig
+```
+
+* 添加我们所需要的模块并编译
+```bash
+# 将选项CONFIG_USB_VIDEO_CLASS设置为模块，即：CONFIG_USB_VIDEO_CLASS=m
+$ gvim .config
+$ make -j4
+```
+
+* 将生成的`uvcvideo.ko`，（位于kernel/drivers/media/video/uvc目录下）发送到手机中，并使用`insmod`加载该驱动模块
 ```bash
 $ adb push uvcvideo.ko /sdcard
 $ adb shell
