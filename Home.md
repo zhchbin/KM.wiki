@@ -1,1 +1,1 @@
-Welcome to the CodeSnippet wiki!
+* [[External USB Camera on Samsung GALAXY S3]]
