@@ -23,7 +23,7 @@ __问题分析__
 __编译过程__
 
 * 交叉编译环境：我采用的编译器版本是`arm-eabi-4.4.3`，一开始用官网4.6报了不少错误。
-* 三星提供的GT-I9300内核源代码：在http://opensource.samsung.com/上搜索`GT-I9300`即可，我用的是最新的：GT-I9300_JB_Opensource_Update9.zip
+* 三星提供的GT-I9300内核源代码：在http://opensource.samsung.com/ 上搜索`GT-I9300`即可，我用的是最新的：GT-I9300_JB_Opensource_Update9.zip
 * 解压开文件可以得到两个文件，分别是`Kernel.tar.gz`，`Platform.tar.gz`，创建目录，解压内核源码
 ```bash
 $ unzip GT-I9300_JB_Opensource_Update9.zip
