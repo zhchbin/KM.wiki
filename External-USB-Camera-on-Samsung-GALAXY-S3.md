@@ -24,12 +24,30 @@ __编译过程__
 
 * 交叉编译环境：我采用的编译器版本是`arm-eabi-4.4.3`，一开始用官网4.6报了不少错误。
 * 三星提供的GT-I9300内核源代码：在http://opensource.samsung.com/上搜索`GT-I9300`即可，我用的是最新的：GT-I9300_JB_Opensource_Update9.zip
-
+* 解压开文件，创建目录，解压内核源码
 ```bash
 $ unzip GT-I9300_JB_Opensource_Update9.zip
+$ mkdir kernel && mv Kernel.zip kernel
+$ unzip 
 ```
-解压开后可以得到两个文件，
 
+* 配置编译器路径和生成.config文件
+* 添加我们所需要的模块
+* 将生成的uvcvideo.ko发送到手机中，并使用`insmod`加载该驱动模块
+```bash
+$ adb push uvcvideo.ko /sdcard
+$ adb shell
+$ su
+$ insmod /sdcard/uvcvideo.ko
+```
+
+* 插入摄像头，检查/dev/下video*节点的修改时间，如果出现了一个节点的修改时间是刚刚插入的时间，那么，恭喜你！剩下来的事情就非常简单了。
+```bash
+$ ls -l /dev/video*
+
+# 假设更新的节点就是/dev/video0，采用下面命令修改权限以允许SimpleWebCam读取
+$ chmod 777 /dev/video0    
+```
 
 [0]: http://www.google.com/nexus/7/
 [1]: http://www.samsung.com/global/galaxys3/
