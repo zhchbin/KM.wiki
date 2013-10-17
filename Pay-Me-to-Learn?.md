@@ -41,28 +41,7 @@ Google从2005年其就开始举办这样的全球性活动，简单地用一句�
 
 ```idl
 namespace globalHotKeys {
-  dictionary SuggestedKey {
-    DOMString? default;
-    DOMString? windows;
-    DOMString? mac;
-    DOMString? linux;
-    DOMString? chromeos;
-  };
-
-  dictionary HotKey {
-    // The name of the Packaged App HotKey.
-    DOMString? name;
-
-    // The Packaged App HotKey description.
-    DOMString? description;
-
-    // The key combination of the HotKey. Note: platform specified combination
-    // has higher priority that the default one.
-    SuggestedKey? suggested_key;
-  };
-
-  callback GetAllCallback = void (HotKey[] hotKeys);
-
+  ...
   interface Functions {
     // Register a global hot key.
     static void register(HotKey hotKey);
@@ -73,12 +52,7 @@ namespace globalHotKeys {
     // Gets an array of all the global hot keys.
     static void getAll(optional GetAllCallback callback);
   };
-
-  interface Events {
-    // Fired when a hot key has been activated from any part of the system.
-    // |hotkey|: The hotkey that has been activated.
-    static void onHotKey(HotKey hotKey);
-  };
+  ...
 };
 ```
 实际上，这样子的设计根本就不可能被接受，因为这样子的设计方式给开发者太高的权限，Extension/App可以随时的修改全局快捷键。经过一段时间的讨论后，@Finnur建议从扩展chrome.commands入手，因为chrome.commands提供了chrome在有焦点的情况下的快捷键，可以共有不少代码。于是乎，最终的设计变成了如下所示。具体讨论的过程可以到相应的API Proposal中查看，[传送门][8]
