@@ -101,9 +101,14 @@ namespace globalHotKeys {
 ```
 在提议这个的过程中，我还接触到了Google的一位应该是PM的人，由于Chrome中NPAPI在2014年其就要被淘汰了以及在Packaged App中不支持NPAPI，而某个功能又需要能够检测到多媒体键的按键信息。比如说下一首，上一首，停止等多媒体键。所以，我的API Proposal也扩展成了现在这个样子，能够让chrome.commands支持多媒体键。虽然这个Proposal在最近才有代码上的进展，对于我自己来说，能够参与到这样子的一个过程，看着自己的想法正在一步步地实现中，有点小骄傲的说！！
 
-关于这个功能的具体实现，还有我在linux平台上的实现，有兴趣浏览一下代码的可以看看[这里][9].
+关于这个功能的具体实现过程，有我在linux平台上的实现哦，有兴趣浏览一下代码的可以看看[这里][9]. 希望这个功能能够早点被大家所用啊！！
 
 #### 我学到了什么呢？
+我觉得很多人都会不知道我上面那一段是在胡扯些什么。算了，不详细介绍上面的细节，要证明能参加GSoC的学生还是有点料的。
+
+在前一段时间GSoC 2013就不知不觉地结束了，也就在这个时候，我意识到了这么有意义的三个月就Over了。打从心里觉得我提交了的代码根本不值那5000美刀，相反地，是Google给我了这些钱，让我去学习。Google给我机会去参与到真实的软件开发过程中。每次想到自己的代码能够通过Chrome这个产品被全世界那么多人使用到，觉得自己花了那么大的精力也值得啊。
+
+最后，推荐阅读两篇文章：[什么是开源精神][10] 和[OPEN SOURCE MADE ME THE MAN I AM][11]
 
 [0]: https://developers.google.com/open-source/soc/
 [1]: https://groups.google.com/a/chromium.org/forum/#!topic/chromium-dev/-a7dsB88KxA
@@ -115,3 +120,5 @@ namespace globalHotKeys {
 [7]: http://www.chromium.org/developers/design-documents/extensions/proposed-changes/apis-under-development
 [8]: https://docs.google.com/document/d/1mFmxLoYrcwdg1pouXpC_MC4SF-nMWDzWaMNrIHgM1pM/edit?usp=sharing
 [9]: https://code.google.com/p/chromium/issues/detail?id=302437
+[10]: https://github.com/lifesinger/lifesinger.github.com/issues/167
+[11]: http://cubiq.org/open-source-made-me-the-man-i-am
