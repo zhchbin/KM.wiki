@@ -108,7 +108,7 @@ namespace globalHotKeys {
 
 在前一段时间GSoC 2013就不知不觉地结束了，也就在这个时候，我意识到了这么有意义的三个月就Over了。打从心里觉得我提交了的代码根本不值那5000美刀，相反地，是Google给我了这些钱，让我去学习。Google给我机会去参与到真实的软件开发过程中。每次想到自己的代码能够通过Chrome这个产品被全世界那么多人使用到，觉得自己花了那么大的精力也值得啊。
 
-最后，推荐阅读两篇文章：[什么是开源精神][10] 和[OPEN SOURCE MADE ME THE MAN I AM][11]
+最后，我也不说开源怎么怎么了，推荐阅读两篇文章：[什么是开源精神][10] 和[OPEN SOURCE MADE ME THE MAN I AM][11]。
 
 [0]: https://developers.google.com/open-source/soc/
 [1]: https://groups.google.com/a/chromium.org/forum/#!topic/chromium-dev/-a7dsB88KxA
