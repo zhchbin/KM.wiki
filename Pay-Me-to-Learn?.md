@@ -25,8 +25,83 @@ Google从2005年其就开始举办这样的全球性活动，简单地用一句�
 
 而我具体写的申请是在chrome的extensions/apps中加入全局快捷键的支持，发出去之后一直没有收到回复，所以我就觉得应该还做点什么事情的。幸运的事情是我看到了Chromium的Issue List中有人提到了相应的需求但是没有被实现，于是我就果断地发了一封邮件给了提需求的Google的工程师。他帮我把邮件转发给了另外一个感兴趣的组，当时我收到回复的时候真心感动得哭了！也就在他的帮助下，我觉得我应该能够被选中了！哈哈。
 
+就这个样子，我就成了luck dog.
+
 #### 在参加GSoC的过程中我做了什么事情？
 
+这一部分估计是一个很长很长的过程。在这期间，其实我每周都会记录下大概做了什么事情并给我的Mentor汇报工作，还是用的蹩脚的英文，感兴趣可以到[这里][5]阅读。总结成一句话就是，我在不断地找我能够解决的问题，写代码解决问题，测试，提交，照着reviewer的意见修改直到能够得到他们的`LGTM`。
+
+第一个我比较满意的Change List是解决了Chrome Packaged App在多屏幕下的问题，具体的Bug是这个样子的，当电脑中外接了一个显示屏，将App的窗口拖到另外一个显示器上，关闭该窗口，断开显示器之后，窗口就没法重新在主屏幕上出现了。虽然一开始不知道从哪里下手，面对代码如此庞大的一个项目，但是慢慢地在尝试的过程中，我发现出现这个问题的原因是Chrome记录下了上一次窗口关闭的位置，当显示区域改变的时候，位置并没有跟着更新。经过一番思索之后，我觉得应该可以也记录下窗口的所在的屏幕大小，然后在创建窗口的时候去检查是否发生了改变，如果变了，就做一些调整窗口位置的操作，使得窗口能够在显示屏中出现。事实上，这个做法被接受了！！[最终代码][6]由@scheib帮我提交进去了。
+
+第二件比较OK的事情就是利用X11的API将Ubuntu Unity Window Manager下GTK+没有了窗口的最小化事件。这个好像是Unity的一个Bug，也有可能是人家故意的。做法其实很简单，就是通过给窗口添加了一个Event Filter的函数，获取对应窗口属性，检查他是否有相应的最小化时应该有属性，然后将这个事件传递给应用窗口就可以顺利解决了！
+
+其实在这期间我解决的问题不少，但都是类似的这种小问题，不过解决起来挺有挑战性的！每当解决一个问题的时候就能够学到该问题相关领域的知识。
+
+接下来还是讲讲我的Proposal的事情。因为我要添加的是一个新的功能，所以得经过一定的流程，[具体流程][7]。一开始我也没有考虑到什么问题，觉得采用以下的API设计方式就搞定了。
+
+```idl
+namespace globalHotKeys {
+  dictionary SuggestedKey {
+    DOMString? default;
+    DOMString? windows;
+    DOMString? mac;
+    DOMString? linux;
+    DOMString? chromeos;
+  };
+
+  dictionary HotKey {
+    // The name of the Packaged App HotKey.
+    DOMString? name;
+
+    // The Packaged App HotKey description.
+    DOMString? description;
+
+    // The key combination of the HotKey. Note: platform specified combination
+    // has higher priority that the default one.
+    SuggestedKey? suggested_key;
+  };
+
+  callback GetAllCallback = void (HotKey[] hotKeys);
+
+  interface Functions {
+    // Register a global hot key.
+    static void register(HotKey hotKey);
+
+    // Unregister a global hot key.
+    static void unregister(HotKey hotKey);
+
+    // Gets an array of all the global hot keys.
+    static void getAll(optional GetAllCallback callback);
+  };
+
+  interface Events {
+    // Fired when a hot key has been activated from any part of the system.
+    // |hotkey|: The hotkey that has been activated.
+    static void onHotKey(HotKey hotKey);
+  };
+};
+```
+实际上，这样子的设计根本就不可能被接受，因为这样子的设计方式给开发者太高的权限，Extension/App可以随时的修改全局快捷键。经过一段时间的讨论后，@Finnur建议从扩展chrome.commands入手，因为chrome.commands提供了chrome在有焦点的情况下的快捷键，可以共有不少代码。于是乎，最终的设计变成了如下所示。具体讨论的过程可以到相应的API Proposal中查看，[传送门][8]
+```json
+{
+  "name" : "my extension",
+  ...
+  "commands": {
+    "toggle-feature-foo": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Toggle feature foo",
+      "global": true                     ← default: false
+    }
+  },
+  ...
+}
+```
+在提议这个的过程中，我还接触到了Google的一位应该是PM的人，由于Chrome中NPAPI在2014年其就要被淘汰了以及在Packaged App中不支持NPAPI，而某个功能又需要能够检测到多媒体键的按键信息。比如说下一首，上一首，停止等多媒体键。所以，我的API Proposal也扩展成了现在这个样子，能够让chrome.commands支持多媒体键。虽然这个Proposal在最近才有代码上的进展，对于我自己来说，能够参与到这样子的一个过程，看着自己的想法正在一步步地实现中，有点小骄傲的说！！
+
+关于这个功能的具体实现，还有我在linux平台上的实现，有兴趣浏览一下代码的可以看看[这里][9].
 
 #### 我学到了什么呢？
 
@@ -35,3 +110,8 @@ Google从2005年其就开始举办这样的全球性活动，简单地用一句�
 [2]: https://code.google.com/p/chromium/issues/detail?id=148463
 [3]: http://zhchbin.github.io/coding/2013/04/25/first-attempt-to-fix-a-bug-of-chromium/
 [4]: https://code.google.com/p/chromium/issues/detail?id=148463
+[5]: http://zhchbin.github.io/2013/05/30/recordofmygsoc2013/
+[6]: https://chromiumcodereview.appspot.com/17564005
+[7]: http://www.chromium.org/developers/design-documents/extensions/proposed-changes/apis-under-development
+[8]: https://docs.google.com/document/d/1mFmxLoYrcwdg1pouXpC_MC4SF-nMWDzWaMNrIHgM1pM/edit?usp=sharing
+[9]: https://code.google.com/p/chromium/issues/detail?id=302437
