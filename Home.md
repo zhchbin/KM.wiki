@@ -2,4 +2,5 @@
 * [[socks代理转HTTP代理]]
 
 ## 开发笔记
-* [[External USB Camera on Samsung GALAXY S3]]
+* [[External USB Camera on Samsung GALAXY S3]] `android`
+* [[*args and **kwargs]] `python`
