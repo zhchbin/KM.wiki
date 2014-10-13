@@ -1,0 +1,30 @@
+## args
+任意长度的参数列表，其类型是一个元组(tuple)。使用：
+```python
+>>> def print_everything(*args):
+        for count, thing in enumerate(args):
+...         print '{0}. {1}'.format(count, thing)
+...
+>>> print_everything('apple', 'banana', 'cabbage')
+0. apple
+1. banana
+2. cabbage
+```
+
+## kwargs
+Keyword argument lists，是一个关键字参数，它是一个字典(dict).
+```python
+>>> def table_things(**kwargs):
+...     for name, value in kwargs.items():
+...         print '{0} = {1}'.format(name, value)
+...
+>>> table_things(apple = 'fruit', cabbage = 'vegetable')
+cabbage = vegetable
+apple = fruit
+```
+
+* 同时使用*args和**kwargs时，*args参数必须列要在**kwargs前。
+
+Reference:
+* http://stackoverflow.com/questions/3394835/args-and-kwargs
+* http://www.cnblogs.com/fengmk2/archive/2008/04/21/1163766.html
