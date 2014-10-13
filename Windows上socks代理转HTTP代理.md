@@ -1,6 +1,6 @@
 1. SSH登录VPS
    ```bash
-   $ ssh -Nf -D <local-socks-port> username@remotehost
+   $ ssh -CfNg -D <local-socks-port> username@remotehost
    ```
    * N: 不执行远程命令
    * f: 后台运行
