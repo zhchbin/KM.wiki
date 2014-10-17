@@ -1,0 +1,14 @@
+== Delete a git branch remotely.
+
+As of Git v1.7.0, you can delete a remote branch using
+
+```bash
+$ git push origin --delete <branchName>
+```
+
+Reference: http://stackoverflow.com/questions/2003505/how-to-delete-a-git-branch-both-locally-and-remotely
+
+== Rename a local branch
+```bash
+$ git branch -m <oldname> <newname>
+```
