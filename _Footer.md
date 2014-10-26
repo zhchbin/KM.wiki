@@ -1,1 +1,1 @@
-别老是想些有的没的
+Stay Hungry. Stay Foolish.
