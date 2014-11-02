@@ -20,3 +20,6 @@
 
 * 场景很重要
 
+## 第2章 前端基础
+
+粗略地过了一篇，现在脑子里剩下的几个关键词：HTTP协议相关，如请求头；DOM树，iframe；Javascript对DOM树的操作（创建，删除，修改，读取HTML内容），获取Cookies，获取地址URL中的数据，Ajax（遵循同源策略），Cookie；本地存储（Cookie，UserData，localStorage，local database, Flash Cookie）；CSS；ActionScript（Flash的安全沙箱等）。
