@@ -23,3 +23,13 @@
 ## 第2章 前端基础
 
 粗略地过了一篇，现在脑子里剩下的几个关键词：HTTP协议相关，如请求头；DOM树，iframe；Javascript对DOM树的操作（创建，删除，修改，读取HTML内容），获取Cookies，获取地址URL中的数据，Ajax（遵循同源策略），Cookie；本地存储（Cookie，UserData，localStorage，local database, Flash Cookie）；CSS；ActionScript（Flash的安全沙箱等）。
+
+## 第3章 前端黑客之XSS
+
+本章主要介绍的是XSS的基本概念
+> 即跨站脚本，发生在目标网站中目标用户的浏览器层面上，当用户浏览器渲染整个HRML文档的过程中出现了不被预期的脚本指令并执行时，XSS就会发生。
+
+* XSS重要的是脚本，多数攻击者都会采用嵌入一段远程或者第三方域的脚本资源。
+* XSS有三类，反射型（需要服务器交互，最简单的例子是服务端会返回提交的XSS代码），存储型（会存储在服务端，最典型的例子是留言板）和DOM XSS。
+* XSS攻击出现的地方不仅是在浏览器中，越来越多的客户端软件也存在该问题，因为这些软件支持HTML解析和Javascript解析，比如QQ客户端。
+* 危害，后面会详细介绍
