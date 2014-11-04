@@ -33,3 +33,7 @@
 * XSS有三类，反射型（需要服务器交互，最简单的例子是服务端会返回提交的XSS代码），存储型（会存储在服务端，最典型的例子是留言板）和DOM XSS。
 * XSS攻击出现的地方不仅是在浏览器中，越来越多的客户端软件也存在该问题，因为这些软件支持HTML解析和Javascript解析，比如QQ客户端。
 * 危害，后面会详细介绍
+
+## 第4章 前端黑客之CSRF
+
+CSRF全称是Cross Site Request Forgery，及跨站请求伪造。这种攻击请求有两个关键点：跨站点的请求和请求是伪造的。CSRF的类型如果按照请求方式分有两种：Get或者Post。按照攻击方式分类：HTML CSRF攻击（请求在HTML元素中发出，比如img的src属性），JSON HiJacking（JSONP中的Callback），Flash CSRF攻击等。
