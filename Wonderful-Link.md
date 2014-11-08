@@ -1,0 +1,1 @@
+[x] http://thesecretlivesofdata.com/raft/  分布式系统一致性问题，Raft算法的可视化演示。
