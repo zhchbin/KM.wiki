@@ -6,7 +6,6 @@
 * [[External USB Camera on Samsung GALAXY S3]] `android`
 * [[*args and **kwargs]] `python`
 * [[Git]]
-* [[C Plus Plus and C]]
 
 ## 读书笔记
 * [[Web 前端 黑客技术揭秘]]
