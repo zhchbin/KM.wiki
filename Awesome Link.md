@@ -1,0 +1,4 @@
+- [x] http://thesecretlivesofdata.com/raft/  分布式系统一致性问题，Raft算法的可视化演示。
+- [x] http://material-ui.com/#/ A CSS Framework and a Set of React Components that Implement Google's Material Design
+- [x] http://jagt.github.io/clumsy/index.html clumsy makes your network condition on Windows significantly worse, but in a managed and interactive manner.
+- [x] http://www.zygotebody.com/ 谷歌人体浏览器可以对人体模型进行3D浏览。可解剖研究人体各个部位，人体器官、骨头和肌肉等及其相应的介绍。用户可以从3D图像上随意移动皮肤、肌肉等，在窗口中还可以输入搜索身体各个部位。有助于人们了解身体各个部位，也有助于解剖学教育。

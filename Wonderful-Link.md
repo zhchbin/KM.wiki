@@ -1,3 +1,0 @@
-- [x] http://thesecretlivesofdata.com/raft/  分布式系统一致性问题，Raft算法的可视化演示。
-- [x] http://material-ui.com/#/ A CSS Framework and a Set of React Components that Implement Google's Material Design
-- [x] http://jagt.github.io/clumsy/index.html clumsy makes your network condition on Windows significantly worse, but in a managed and interactive manner.
