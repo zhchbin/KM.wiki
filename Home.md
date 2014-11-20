@@ -9,4 +9,4 @@
 
 ## 读书笔记
 * [[Web 前端 黑客技术揭秘]]
-* [[Wonderful Link]]
+* [[Awesome Link]]
