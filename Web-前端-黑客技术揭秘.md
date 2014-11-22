@@ -50,15 +50,11 @@ CSRF全称是Cross Site Request Forgery，及跨站请求伪造。这种攻击�
 
 1. 普通XSS漏洞自动化挖掘思路
 
-    URL：`<scheme>://<netloc>/<path>?<query>#<fragment>`，对于攻击者而言，可以控制的输入点有三个部分：`<path>, <query>, <fragment>`
+    1. URL：`<scheme>://<netloc>/<path>?<query>#<fragment>`，对于攻击者而言，可以控制的输入点有三个部分：`<path>, <query>, <fragment>`
 
-2. HTML中的玄机
+    2. HTML中的玄机：输出点在哪里？比如HTML标签之间，之内，JS代码的值，CSS代码。而对于输出在HTML标签之内的情况，还可以分以下几类场景：(1)src/href/action等属性内 (2) on事件 (3)style属性内
 
-    输出点在哪里？比如HTML标签之间，之内，JS代码的值，CSS代码。而对于输出在HTML标签之内的情况，还可以分以下几类场景：(1)src/href/action等属性内 (2) on事件 (3)style属性内
-
-3. 请求中的玄机
-
-    随机构造的“探子”，目的：参数值是否出现在响应中，或者出现在HTML的哪个部分中。
+    3. 请求中的玄机：随机构造的“探子”，目的：参数值是否出现在响应中，或者出现在HTML的哪个部分中。
 
 
 
