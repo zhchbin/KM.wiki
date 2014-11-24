@@ -6,7 +6,7 @@
 * [[External USB Camera on Samsung GALAXY S3]] `android`
 * [[*args and **kwargs]] `python`
 * [[Git]]
-* [[Build icecc/icecream]]
+* [How to implement server push in Flask framework?](http://stackoverflow.com/questions/12232304/how-to-implement-server-push-in-flask-framework)
 
 ## 读书笔记
 * [[Web 前端 黑客技术揭秘]]
