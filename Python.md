@@ -28,3 +28,19 @@ apple = fruit
 Reference:
 * http://stackoverflow.com/questions/3394835/args-and-kwargs
 * http://www.cnblogs.com/fengmk2/archive/2008/04/21/1163766.html
+
+## Traverse through the files in a directory?
+
+```py
+import glob
+
+for file in glob.glob('*.log'):
+    print file
+```
+
+```py
+import os
+
+for file in os.listdir('.'):
+    print file
+```
