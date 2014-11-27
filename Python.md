@@ -44,3 +44,18 @@ import os
 for file in os.listdir('.'):
     print file
 ```
+
+## Parse arguments
+
+```py
+import argparse
+
+def main(argv):
+    parser = argparse.ArgumentParser()
+    parser.add_argument('log_dir', metavar='directory', type=str, nargs=None,
+        help='The directory containing .log files.')
+    log_dir = vars(parser.parse_args(argv))['log_dir']
+
+if __name__ == '__main__':
+    main(sys.argv[1:])
+```
