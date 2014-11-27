@@ -4,7 +4,7 @@
 
 ## 开发笔记
 * [[External USB Camera on Samsung GALAXY S3]] `android`
-* [[*args and **kwargs]] `python`
+* [[Python]]
 * [[Git]]
 * [How to implement server push in Flask framework?](http://stackoverflow.com/questions/12232304/how-to-implement-server-push-in-flask-framework)
 
