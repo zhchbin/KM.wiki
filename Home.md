@@ -8,6 +8,7 @@
 * [[Git]]
 * [How to implement server push in Flask framework?](http://stackoverflow.com/questions/12232304/how-to-implement-server-push-in-flask-framework)
 * [[Protobuf Service]]
+* [[ESP8266]]
 
 ## 读书笔记
 * [[Web 前端 黑客技术揭秘]]
