@@ -12,3 +12,8 @@ Reference: http://stackoverflow.com/questions/2003505/how-to-delete-a-git-branch
 ```bash
 $ git branch -m <oldname> <newname>
 ```
+
+### Remote ssh repository
+```
+ssh://user@host:1234/srv/git/example
+```
