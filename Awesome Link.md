@@ -4,3 +4,4 @@
 - [x] http://www.zygotebody.com/ 谷歌人体浏览器可以对人体模型进行3D浏览。可解剖研究人体各个部位，人体器官、骨头和肌肉等及其相应的介绍。用户可以从3D图像上随意移动皮肤、肌肉等，在窗口中还可以输入搜索身体各个部位。有助于人们了解身体各个部位，也有助于解剖学教育。
 - [ ] http://www.andrew.cmu.edu/course/15-749/READINGS/required/ Distributed systems readings
 - [x] http://raysohn.com/posts/decoding-floats.html Decoding Floats
+- [x] http://www.catonmat.net/blog/unix-utilities-pipe-viewer/ Linux终端下可视化监控数据通过管道的进度
