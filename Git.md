@@ -20,5 +20,5 @@ ssh://user@host:1234/srv/git/example
 
 ### Get git root
 ```bash
-$git rev-parse --show-toplevel
+$ git rev-parse --show-toplevel
 ```
