@@ -14,3 +14,10 @@ struct CHAR ch1;
 ## GCC flag: `g`
 
 > The -g flag does not affect code generation, only the symbol table and debug metadata are changed. Those do not live in the executable code section, so they won't even affect performance when the code is run outside of hte debugger.
+
+## Variadic Macros
+```c
+#define LOG_INFO(format, arg...) printf("[%u]" format "\n", system_get_time(), ##arg)
+```
+
+Reference: https://gcc.gnu.org/onlinedocs/cpp/Variadic-Macros.html
