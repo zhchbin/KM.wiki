@@ -5,3 +5,4 @@
 - [ ] http://www.andrew.cmu.edu/course/15-749/READINGS/required/ Distributed systems readings
 - [x] http://raysohn.com/posts/decoding-floats.html Decoding Floats
 - [x] http://www.catonmat.net/blog/unix-utilities-pipe-viewer/ Linux终端下可视化监控数据通过管道的进度
+- [x] http://www.hashbangcode.com/blog/monitoring-performance-munin 使用`Munin`监控服务器性能
