@@ -22,3 +22,10 @@ ssh://user@host:1234/srv/git/example
 ```bash
 $ git rev-parse --show-toplevel
 ```
+
+### Only show modified files
+```bash
+$ git ls-files -m
+```
+
+Reference: http://stackoverflow.com/questions/10018533/is-it-possible-to-git-status-only-modified-files
