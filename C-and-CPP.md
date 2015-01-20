@@ -21,3 +21,19 @@ struct CHAR ch1;
 ```
 
 Reference: https://gcc.gnu.org/onlinedocs/cpp/Variadic-Macros.html
+
+## Get Process Count
+
+```cpp
+int GetProcessorCount() {
+#ifdef _WIN32
+  SYSTEM_INFO info;
+  GetSystemInfo(&info);
+  return info.dwNumberOfProcessors;
+#else
+  return sysconf(_SC_NPROCESSORS_ONLN);
+#endif
+}
+```
+
+Reference: https://github.com/martine/ninja/blob/94e5c074bb4120b0bb4f5459e50e2fe4c3bacac6/src/util.cc#L500-L508
