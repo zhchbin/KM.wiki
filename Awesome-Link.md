@@ -7,3 +7,4 @@
 - [x] http://www.catonmat.net/blog/unix-utilities-pipe-viewer/ Linux终端下可视化监控数据通过管道的进度
 - [x] http://www.hashbangcode.com/blog/monitoring-performance-munin 使用`Munin`监控服务器性能
 - [x] http://www.suninf.net/category/chrome.html 关于Chromium中的一些代码分析与使用
+- [ ] http://dbahire.com/which-compression-tool-should-i-use-for-my-database-backups/ An interesting and recent run-through of different popular compression libraries from a db-developer's view but also relevant for a C++ developer who wants to add compression to his applications.
