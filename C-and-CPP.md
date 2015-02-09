@@ -44,11 +44,11 @@ Reference: https://github.com/martine/ninja/blob/94e5c074bb4120b0bb4f5459e50e2fe
 
 Here's the table:
 
-`LPSTR` = `char*`
-`LPCSTR` = `const char*`
-`LPWSTR` = `wchar_t*`
-`LPCWSTR` = `const wchar_t*`
-`LPTSTR` = `char*` or `wchar_t*` depending on _UNICODE
-`LPCTSTR` =  `const char*` or `const wchar_t*` depending on _UNICODE
+* `LPSTR` = `char*`
+* `LPCSTR` = `const char*`
+* `LPWSTR` = `wchar_t*`
+* `LPCWSTR` = `const wchar_t*`
+* `LPTSTR` = `char*` or `wchar_t*` depending on _UNICODE
+* `LPCTSTR` =  `const char*` or `const wchar_t*` depending on _UNICODE
 
 Reference: http://programmers.stackexchange.com/questions/194764/what-is-lpctstr
