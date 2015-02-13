@@ -9,3 +9,4 @@
 - [x] http://www.suninf.net/category/chrome.html 关于Chromium中的一些代码分析与使用
 - [ ] http://dbahire.com/which-compression-tool-should-i-use-for-my-database-backups/ An interesting and recent run-through of different popular compression libraries from a db-developer's view but also relevant for a C++ developer who wants to add compression to his applications.
 - [x] http://ww3.sinaimg.cn/large/62809c0fjw1eop9mv3byjj20dw07mmxi.jpg  几种IO模式
+- [x] http://blog.noctua-software.com/c-tricks.html 10 C99 tricks
