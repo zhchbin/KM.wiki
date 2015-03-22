@@ -11,3 +11,4 @@
 - [x] http://ww3.sinaimg.cn/large/62809c0fjw1eop9mv3byjj20dw07mmxi.jpg  几种IO模式
 - [x] http://blog.noctua-software.com/c-tricks.html 10 C99 tricks
 - [x] http://www.binarytides.com/linux-commands-hardware-info/ 16 commands to check hardware information on Linux
+- [x] http://www.17ce.com/ 测试网站是否被封。
