@@ -59,3 +59,20 @@ def main(argv):
 if __name__ == '__main__':
     main(sys.argv[1:])
 ```
+
+## Default Parameter Values in Python
+
+```python
+>>> def function(data=[]):
+...     data.append(1)
+...     return data
+...
+>>> function()
+[1]
+>>> function()
+[1, 1]
+>>> function()
+[1, 1, 1]
+```
+
+* http://effbot.org/zone/default-values.htm
