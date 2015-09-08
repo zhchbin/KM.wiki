@@ -1,4 +1,4 @@
-# Build
+## Build
 
 ```bash
 $ git clone https://github.com/processone/ejabberd.git
