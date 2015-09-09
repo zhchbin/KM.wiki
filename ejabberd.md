@@ -7,3 +7,17 @@ $ ./configure --enable-mysql --enable-pgsql --enable-riak --enable-sqlite --enab
 $ make -j3
 $ make test
 ```
+
+## ODBC config
+
+* /etc/ejabberd/ejabberd.yml
+
+```yaml
+default_db: odbc
+odbc_database: "ejabberd"
+odbc_password: "<<Password>>"
+odbc_port: 3306
+odbc_server: "localhost"
+odbc_type: mysql
+odbc_username: "ejabberd"
+```
