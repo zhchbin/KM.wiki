@@ -1,4 +1,5 @@
-## Build
+# ejabberd
+### Build
 
 ```bash
 $ git clone https://github.com/processone/ejabberd.git
@@ -8,7 +9,7 @@ $ make -j3
 $ make test
 ```
 
-## ODBC config
+### ODBC config
 
 * /etc/ejabberd/ejabberd.yml
 
@@ -22,7 +23,9 @@ odbc_type: mysql
 odbc_username: "ejabberd"
 ```
 
-## Start erlang application from command line
+# Erlang
+
+### Start erlang application from command line
 
 ```bash
 $ erl -pa ebin -eval "application:start(myapp)" -noshell -s init stop
