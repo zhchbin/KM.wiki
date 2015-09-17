@@ -21,3 +21,9 @@ odbc_server: "localhost"
 odbc_type: mysql
 odbc_username: "ejabberd"
 ```
+
+## Start erlang application from command line
+
+```bash
+$ erl -pa ebin -eval "application:start(myapp)" -noshell -s init stop
+```
