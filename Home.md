@@ -1,4 +1,4 @@
-* [[socks代理转HTTP代理]]
+* [[代理]]
 * [[[转]用命令行录制屏幕操作视频]]
 * [[External USB Camera on Samsung GALAXY S3]] `android`
 * [[Python]]
