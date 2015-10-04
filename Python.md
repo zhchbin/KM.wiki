@@ -76,3 +76,10 @@ if __name__ == '__main__':
 ```
 
 * http://effbot.org/zone/default-values.htm
+
+## 正则
+
+```python
+# r.content = '...... 计算：77+70=? <input type="hidden" name="formhash" value="52b50351"> ......'
+re.findall(u'(\d+)\+(\d+)=.+?<input type="hidden" name="formhash" value="(.+?)">', r.content, re.S)
+```
